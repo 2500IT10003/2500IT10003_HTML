@@ -1,0 +1,90 @@
+body{
+    background-color: whitesmoke;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 , p{
+    color: #5c3a21;
+}
+#shop-header{
+    text-align: center;
+    line-height: 0.5;
+}
+.nav-list{
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    gap: 20px;
+}
+.nav-list a{
+    color: rgb(73, 45, 3);
+    text-decoration: none;
+
+}
+.nav-list a:hover {
+    color: darkgoldenrod;
+}
+.menu-container{
+    
+    font-style: italic;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #f5ebe0;
+    padding: 30px;
+    border: 1px solid #e3d5ca;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+}
+.menu-item{
+     display: flex;
+     align-items: center;
+     gap: 15px;
+     padding: 10px;
+     background-color: #ffffff;
+     border-radius: 12px;
+     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.menu-item:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+.img{
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.drink-details{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 10px;
+}
+.drink-name{
+    color: #4a3728;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.drink-price{
+    color: #b07d62;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+.order-btn{
+    width: 100%;
+    background-color: #8c6239;
+    color: #ffffff;
+    padding: 14px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer; 
+    margin-top: 15px;
+    
+}
+.order-btn:hover {
+  background-color: #5c3a21; 
+  
+}
